@@ -1,0 +1,5 @@
+"term","odds_ratio","ci_lower","ci_upper"
+"glu (per 10 mg/dL)",1.37,1.2,1.56
+"bmi",1.08,1.01,1.15
+"age",1.06,1.02,1.1
+"ped",5.58,1.54,20.2

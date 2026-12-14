@@ -1,0 +1,5 @@
+"predictor","vif","p_squared_term"
+"glu",1.18,0.346
+"bmi",1.09,0.00677
+"age",1.15,0.025
+"ped",1.05,0.584
